@@ -12,27 +12,51 @@ document.addEventListener("DOMContentLoaded", function () {
 
     const hamburger = document.getElementById("hamburger");
     const mobileMenu = document.getElementById("mobileMenu");
+    const servicesToggle = document.getElementById("mobileServicesToggle");
+    const servicesSubmenu = document.getElementById("mobileServicesMenu");
+
+    function collapseServicesSubmenu() {
+        if (!servicesToggle || !servicesSubmenu) return;
+        servicesToggle.classList.remove("open");
+        servicesSubmenu.classList.remove("open");
+        servicesToggle.setAttribute("aria-expanded", "false");
+    }
+
+    if (servicesToggle && servicesSubmenu) {
+        servicesToggle.addEventListener("click", function () {
+            const isOpen = servicesSubmenu.classList.toggle("open");
+            servicesToggle.classList.toggle("open", isOpen);
+            servicesToggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+        });
+    }
+
     if (hamburger && mobileMenu) {
         hamburger.addEventListener("click", function () {
             mobileMenu.classList.toggle("open");
             hamburger.classList.toggle("open");
+            if (!mobileMenu.classList.contains("open")) {
+                collapseServicesSubmenu();
+            }
         });
         document.addEventListener("click", function (e) {
             if (!hamburger.contains(e.target) && !mobileMenu.contains(e.target)) {
                 mobileMenu.classList.remove("open");
                 hamburger.classList.remove("open");
+                collapseServicesSubmenu();
             }
         });
         mobileMenu.querySelectorAll("a").forEach(function (link) {
             link.addEventListener("click", function () {
                 mobileMenu.classList.remove("open");
                 hamburger.classList.remove("open");
+                collapseServicesSubmenu();
             });
         });
         window.addEventListener("resize", function () {
             if (window.innerWidth > 1200) {
                 mobileMenu.classList.remove("open");
                 hamburger.classList.remove("open");
+                collapseServicesSubmenu();
             }
         });
     }
@@ -55,16 +79,13 @@ document.addEventListener("DOMContentLoaded", function () {
         if (!button) return;
 
         if (link.getAttribute("href") === currentPath) {
-            button.classList.remove("inactive");
-            button.classList.add("active");
-
             link.addEventListener("click", function (e) {
                 e.preventDefault(); // stops page refresh
             });
 
-        } else {
-            button.classList.add("inactive");
         }
+        button.classList.remove("active");
+        button.classList.add("inactive");
     });
 
     const observer = new IntersectionObserver(function (entries) {

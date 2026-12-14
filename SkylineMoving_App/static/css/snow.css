@@ -1,0 +1,256 @@
+.snow-removal-hero
+{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  background-image: url(../img/snowstormIMG.png);
+  background-size: cover;
+  background-position: center;
+  padding: 40px 40px;
+  min-height: 320px;
+}
+
+.snow-removal-title
+{
+  margin: 0 0 0.67em 0;
+  font-size: 2rem;
+  font-weight: 600;
+  color: #203354;
+  font-family: 'Montserrat', sans-serif;
+  text-align: center;
+}
+
+.snow-removal-subtitle
+{
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 400;
+  color: #187ba2;
+  margin: 0;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.snow-removal-content
+{
+  background: #e6e6e6;
+  padding: 60px 24px;
+  width: 100%;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.snow-removal-heading
+{
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #203354;
+  margin: 0 0 16px 0;
+}
+
+.snow-removal-text
+{
+  font-family: Arial, sans-serif;
+  font-size: 1rem;
+  color: black;
+  line-height: 1.7;
+  max-width: 700px;
+  margin: 0 auto;
+}
+.snow-grid
+{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  max-width: 900px;
+  margin: 48px auto 0 auto;
+  counter-reset: snow-card;
+}
+
+.snow-card
+{
+  position: relative;
+  counter-increment: snow-card;
+  background: white;
+  border-radius: 12px;
+  padding: 28px 24px 56px 24px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
+  min-height: 160px;
+  box-sizing: border-box;
+  border: 2px solid transparent;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.snow-card::after
+{
+  content: counter(snow-card, decimal-leading-zero);
+  position: absolute;
+  right: 20px;
+  bottom: 14px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #203354;
+  line-height: 1;
+}
+
+.snow-card:hover
+{
+  transform: translateY(-6px);
+  border-color: #203354;
+  box-shadow: 0 12px 24px rgba(32, 51, 84, 0.35);
+}
+
+@media (max-width: 700px)
+{
+  .snow-grid
+  {
+    grid-template-columns: 1fr;
+  }
+}
+
+.snow-card-title
+{
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: black;
+  text-align: left;
+  margin: 0 0 12px 0;
+  transition: color 0.2s ease;
+}
+
+.snow-card:hover .snow-card-title
+{
+  color: #203354;
+}
+
+.snow-card-text
+{
+  font-family: Arial, sans-serif;
+  font-size: 0.9rem;
+  color: black;
+  text-align: left;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.snow-removal-main
+{
+  background-color: white;
+  padding: 60px 24px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.snow-main-grid
+{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.snow-main-card
+{
+  background: white;
+  border-radius: 12px;
+  padding: 36px 32px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
+  min-height: 300px;
+  box-sizing: border-box;
+  border: 2px solid transparent;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.snow-main-card:hover
+{
+  transform: translateY(-6px);
+  border-color: #203354;
+  box-shadow: 0 12px 24px rgba(32, 51, 84, 0.35);
+}
+
+.snow-main-card
+{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.snow-main-icon
+{
+  display: block;
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  margin: 0 auto 20px auto;
+}
+
+.snow-main-title
+{
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: black;
+  text-align: center;
+  margin: 0;
+  transition: color 0.2s ease;
+}
+
+.snow-main-card:hover .snow-main-title
+{
+  color: #203354;
+}
+
+.snow-main-text
+{
+  font-family: Arial, sans-serif;
+  font-size: 0.95rem;
+  color: black;
+  text-align: center;
+  line-height: 1.7;
+  margin: 28px 0 0 0;
+}
+
+.snow-main-buttons
+{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.snow-main-btn
+{
+  background: #203354;
+  border: none;
+  border-radius: 8px;
+  padding: 14px 40px;
+  cursor: pointer;
+  color: #fff;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  font-size: large;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 240px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.snow-main-btn img
+{
+  border-radius: 50%;
+}
+
+.snow-main-btn:hover
+{
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(32, 51, 84, 0.35);
+}

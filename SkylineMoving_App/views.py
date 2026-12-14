@@ -43,6 +43,9 @@ def about(request):
 def reviews(request):
     return render(request, 'reviews.html')
 
+def snow(request):
+    return render(request, 'snow.html')
+
 def contact(request):
     if request.method == 'POST':
         success, form = quote_submission_handler(request)

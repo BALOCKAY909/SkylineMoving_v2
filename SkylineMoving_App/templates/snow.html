@@ -1,0 +1,70 @@
+{% extends "dashboard.html" %}
+{% load static %}
+
+{% block title %}Snow Removal | Skyline Moving Nebraska{% endblock %}
+
+{% block meta_description %}
+Discover professional snow removal services from Skyline Moving Nebraska, ensuring safe and accessible driveways, walkways, and commercial properties in Omaha, Lincoln, and surrounding Nebraska communities.
+{% endblock %}
+
+{% block og_title %}Snow Removal | Skyline Moving Nebraska{% endblock %}
+
+{% block og_description %}
+Professional snow removal services from Skyline Moving Nebraska, keeping your driveways, walkways, and commercial properties safe and accessible in Omaha, Lincoln, and surrounding areas.
+{% endblock %}
+
+{% block content %}
+<link rel="stylesheet" href="{% static '/css/snow.css' %}">
+
+<div class="snow-removal-hero" id="snow-removal-hero">
+    <h1 class="snow-removal-title">When Snow Falls, We Keep You Moving.</h1>
+    <p class="snow-removal-subtitle">From residential driveways to commercial properties, our experienced Omaha team provides reliable, professional snow removal services to keep your property safe and accessible all winter long.</p>
+</div>
+<div class="snow-removal-main" id="snow-removal-main">
+    <div class="snow-main-grid">
+        <div class="snow-main-card">
+            <img class="snow-main-icon" src="{% static '/img/darkBlueHomeIMG.png' %}" alt="Residential Snow Removal">
+            <h3 class="snow-main-title">Residential Snow Removal</h3>
+            <p class="snow-main-text">Keep your home safe and accessible with reliable snow removal for driveways, sidewalks, and walkways. Our team handles the hard work so you can enjoy a worry-free winter.</p>
+        </div>
+        <div class="snow-main-card">
+            <img class="snow-main-icon" src="{% static '/img/darkBlueOfficeIMG.png' %}" alt="Commercial Snow Removal">
+            <h3 class="snow-main-title">Commercial Snow Removal</h3>
+            <p class="snow-main-text">Our professional snow removal services ensure your parking lots, sidewalks, and entrances remain safe and accessible. We help minimize winter disruptions so you can focus on running your business.</p>
+        </div>
+    </div>
+    <div class="snow-main-buttons">
+        <a href="/contact/#quote">
+            <button class="snow-main-btn">Get a Free Quote</button>
+        </a>
+        <a href="tel:5312225122">
+            <button class="snow-main-btn">
+                <img src="{% static '/img/callUsSymbolBlue.png' %}" alt="Call Us" width="24" height="24">
+                Give us a Call
+            </button>
+        </a>
+    </div>
+</div>
+<div class="snow-removal-content" id="snow-removal-content">
+    <h2 class="snow-removal-heading">Skyline Snow Removal Services</h2>
+    <p class="snow-removal-text">Driveway and sidewalk cleared every time 2 inches or more of snow falls. Overnight snow done by 7 AM.</p>
+    <div class="snow-grid">
+        <div class="snow-card">
+            <h3 class="snow-card-title">Parking Lot Plowing</h3>
+            <p class="snow-card-text">Keep your parking lots clear, safe, and accessible for customers and employees throughout the winter.</p>
+        </div>
+        <div class="snow-card">
+            <h3 class="snow-card-title">Driveway &amp; Sidewalk Clearing</h3>
+            <p class="snow-card-text">Ensure safe and convenient access to your property with thorough driveway and sidewalk snow removal.</p>
+        </div>
+        <div class="snow-card">
+            <h3 class="snow-card-title">Seasonal Service Plans</h3>
+            <p class="snow-card-text">Enjoy dependable snow removal all winter long with convenient service plans and predictable seasonal pricing.</p>
+        </div>
+        <div class="snow-card">
+            <h3 class="snow-card-title">24/7 Storm Response</h3>
+            <p class="snow-card-text">Count on our team to respond promptly whenever winter weather strikes, day or night.</p>
+        </div>
+    </div>
+</div>
+{% endblock %}

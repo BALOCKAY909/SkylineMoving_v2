@@ -58,6 +58,135 @@
   background: rgb(160, 20, 36);
 }
 
+.mobile-dropdown
+{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.mobile-menu .mobile-dropdown-row
+{
+  display: flex;
+  align-items: stretch;
+  width: 100%;
+  box-sizing: border-box;
+  background: #fff;
+  color: rgb(195, 28, 47);
+  border: 2px solid #fff;
+  border-radius: 6px;
+  overflow: hidden;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.mobile-menu .mobile-dropdown-row:hover
+{
+  background: rgb(160, 20, 36);
+  border-color: rgb(160, 20, 36);
+  color: #fff;
+}
+
+.mobile-menu .mobile-dropdown-row.is-active,
+.mobile-menu .mobile-dropdown-row.is-active:hover
+{
+  background: rgb(195, 28, 47);
+  border-color: rgb(195, 28, 47);
+  color: #fff;
+}
+
+.mobile-menu .mobile-dropdown-row > a
+{
+  flex: 1;
+  width: auto;
+  min-width: 0;
+  color: inherit;
+  text-decoration: none;
+}
+
+.mobile-menu .mobile-dropdown-row > a > button,
+.mobile-menu .mobile-dropdown-row > a > button:hover
+{
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  color: inherit;
+}
+
+.mobile-dropdown-toggle
+{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 48px;
+  background: transparent;
+  color: inherit;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.mobile-dropdown-toggle svg
+{
+  transition: transform 0.3s ease;
+}
+
+.mobile-dropdown-toggle.open svg
+{
+  transform: rotate(180deg);
+}
+
+.mobile-submenu
+{
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: max-height 0.3s ease, opacity 0.3s ease, padding-top 0.3s ease;
+}
+
+.mobile-submenu.open
+{
+  max-height: 200px;
+  opacity: 1;
+  padding-top: 16px;
+}
+
+.mobile-menu .mobile-submenu a
+{
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px 14px 10px 36px;
+  background: #fff;
+  border: 2px solid #fff;
+  border-radius: 6px;
+  text-align: left;
+  font-family: Arial, sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: normal;
+  color: rgb(195, 28, 47);
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.mobile-menu .mobile-submenu a:hover
+{
+  background: rgb(160, 20, 36);
+  border-color: rgb(160, 20, 36);
+  color: #fff;
+}
+
+.mobile-menu .mobile-submenu a.active,
+.mobile-menu .mobile-submenu a.active:hover
+{
+  background: rgb(195, 28, 47);
+  border-color: rgb(195, 28, 47);
+  color: #fff;
+}
+
 .mobile-menu .nav-quote-btn
 {
   width: 100%;
@@ -92,7 +221,7 @@
   width: 100%;
   background: rgb(195, 28, 47);
   color: #fff;
-  font-family: 'Montserrat', sans-serif;
+  font-family: Arial, sans-serif;
   font-weight: 800;
   font-size: 1rem;
   padding: 10px 14px;
