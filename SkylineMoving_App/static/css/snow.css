@@ -254,3 +254,75 @@
   transform: translateY(-6px);
   box-shadow: 0 12px 24px rgba(32, 51, 84, 0.35);
 }
+
+@media (max-width: 700px)
+{
+  .snow-main-grid
+  {
+    grid-template-columns: 1fr;
+  }
+
+  .snow-main-card
+  {
+    min-height: 0;
+  }
+}
+
+.snow-main-card.snow-fade-in
+{
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.snow-main-card.snow-fade-in.show
+{
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.snow-main-card.snow-fade-in.show:hover
+{
+  transform: translateY(-6px);
+  border-color: #203354;
+  box-shadow: 0 12px 24px rgba(32, 51, 84, 0.35);
+}
+
+.snow-main-btn.snow-fade-in
+{
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease, box-shadow 0.2s ease;
+}
+
+.snow-main-btn.snow-fade-in.show
+{
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.snow-main-btn.snow-fade-in.show:hover
+{
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(32, 51, 84, 0.35);
+}
+
+.snow-card.snow-fade-in
+{
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.snow-card.snow-fade-in.show
+{
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.snow-card.snow-fade-in.show:hover
+{
+  transform: translateY(-6px);
+  border-color: #203354;
+  box-shadow: 0 12px 24px rgba(32, 51, 84, 0.35);
+}
