@@ -14,6 +14,7 @@ class StaticViewSitemap(Sitemap):
             "about",
             "contact",
             "reviews",
+            "snow",
         ]
 
     def location(self, item):
